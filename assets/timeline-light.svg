@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Timeline: 2021 DUT in Web and Computer Science at EWA; 2023 backend developer at Humaneo/Mibtech; 2023 founding engineer at TimLead to present; 2024 bachelor's at Sorbonne Université; 2025 master's in Big Data and Cloud at ENSET, in progress.">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8c959f"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="230" fill="#ffffff"/>
+  <text x="40.0" y="38.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" fill="#656d76" text-anchor="start" letter-spacing="1.4">THE PATH SO FAR</text>
+  <rect x="60.0" y="112.0" width="880.0" height="2.0" rx="1" fill="#d0d7de"/>
+  <circle cx="60.0" cy="113" r="6" fill="#ffffff" stroke="#656d76" stroke-width="2.5"/>
+  <text x="54.0" y="56.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#656d76" text-anchor="start">2021</text>
+  <text x="54.0" y="76.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="start">DUT, Web &amp; CS</text>
+  <text x="54.0" y="94.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="start">EWA École du Digital</text>
+  <circle cx="280.0" cy="113" r="6" fill="#ffffff" stroke="#bc4c00" stroke-width="2.5"/>
+  <text x="280.0" y="156.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#bc4c00" text-anchor="middle">2023</text>
+  <text x="280.0" y="176.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">Backend developer</text>
+  <text x="280.0" y="194.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">Humaneo / Mibtech</text>
+  <circle cx="500.0" cy="113" r="6" fill="#ffffff" stroke="#1a7f37" stroke-width="2.5"/>
+  <text x="500.0" y="56.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#1a7f37" text-anchor="middle">2023</text>
+  <text x="500.0" y="76.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">Founding engineer</text>
+  <text x="500.0" y="94.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">TimLead — present</text>
+  <circle cx="720.0" cy="113" r="6" fill="#ffffff" stroke="#656d76" stroke-width="2.5"/>
+  <text x="720.0" y="156.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#656d76" text-anchor="middle">2024</text>
+  <text x="720.0" y="176.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="middle">BSc, Web &amp; Software Dev</text>
+  <text x="720.0" y="194.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">Sorbonne Université</text>
+  <circle cx="940.0" cy="113" r="6" fill="#ffffff" stroke="#0969da" stroke-width="2.5"/>
+  <text x="946.0" y="56.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#0969da" text-anchor="end">2025</text>
+  <text x="946.0" y="76.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#1f2328" text-anchor="end">MSc, Big Data &amp; Cloud</text>
+  <text x="946.0" y="94.0" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="end">ENSET — in progress</text>
+</svg>
