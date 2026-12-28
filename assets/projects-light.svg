@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Three projects: TimLead, F1 Race Predictor, Agentic RAG for Formula 1">
+  <rect width="1000" height="250" fill="#ffffff"/>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.00s" fill="freeze"/>
+    <rect x="20.0" y="20" width="306.7" height="210" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="36.0" y="20" width="0" height="3" rx="1.5" fill="#0969da"><animate attributeName="width" from="0" to="56" dur="0.6s" begin="0.40s" fill="freeze"/></rect>
+    <text x="40.0" y="56" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#656d76">PRODUCTION</text>
+    <text x="40.0" y="86" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f2328">TimLead</text>
+    <text x="40.0" y="116" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">Field-operations SaaS. Modular Rails</text>
+    <text x="40.0" y="135" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">monolith, built from an empty repo</text>
+    <text x="40.0" y="154" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">to 5,000+ daily users.</text>
+    <rect x="40.0" y="182.0" width="55.2" height="22" rx="11" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.3"/>
+    <text x="67.6" y="197.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#0969da">Rails 7</text>
+    <rect x="102.2" y="182.0" width="55.2" height="22" rx="11" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.3"/>
+    <text x="129.8" y="197.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#0969da">PostGIS</text>
+    <rect x="164.4" y="182.0" width="55.2" height="22" rx="11" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.3"/>
+    <text x="192.0" y="197.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#0969da">Sidekiq</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.15s" fill="freeze"/>
+    <rect x="346.7" y="20" width="306.7" height="210" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="362.7" y="20" width="0" height="3" rx="1.5" fill="#0969da"><animate attributeName="width" from="0" to="56" dur="0.6s" begin="0.55s" fill="freeze"/></rect>
+    <text x="366.7" y="56" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#656d76">SIDE PROJECT</text>
+    <text x="366.7" y="86" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f2328">F1 Race Predictor</text>
+    <text x="366.7" y="116" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">Rails 7.2 + Hotwire front end over</text>
+    <text x="366.7" y="135" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">a Python FastAPI model service</text>
+    <text x="366.7" y="154" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">that predicts race outcomes.</text>
+    <rect x="366.7" y="182.0" width="55.2" height="22" rx="11" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.3"/>
+    <text x="394.3" y="197.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#0969da">Hotwire</text>
+    <rect x="428.9" y="182.0" width="55.2" height="22" rx="11" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.3"/>
+    <text x="456.5" y="197.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#0969da">FastAPI</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="0.30s" fill="freeze"/>
+    <rect x="673.3" y="20" width="306.7" height="210" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <rect x="689.3" y="20" width="0" height="3" rx="1.5" fill="#0969da"><animate attributeName="width" from="0" to="56" dur="0.6s" begin="0.70s" fill="freeze"/></rect>
+    <text x="693.3" y="56" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#656d76">SIDE PROJECT</text>
+    <text x="693.3" y="86" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#1f2328">Agentic RAG for F1</text>
+    <text x="693.3" y="116" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">LangGraph system that breaks a</text>
+    <text x="693.3" y="135" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">multi-hop question apart and</text>
+    <text x="693.3" y="154" font-family="ui-sans-serif,-apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="13" fill="#57606a">answers each piece in order.</text>
+    <rect x="693.3" y="182.0" width="68.4" height="22" rx="11" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.3"/>
+    <text x="727.5" y="197.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#0969da">LangGraph</text>
+    <rect x="768.7" y="182.0" width="61.8" height="22" rx="11" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.3"/>
+    <text x="799.6" y="197.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" text-anchor="middle" fill="#0969da">LLM APIs</text>
+  </g>
+</svg>
