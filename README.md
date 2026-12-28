@@ -1,48 +1,57 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
-  <img src="assets/signature-light.svg" width="100%" alt="Achraf B'Sibiss, backend engineer. Rails, Postgres, infrastructure. Founding engineer at TimLead, Casablanca, Morocco. 5,000+ daily users served, CI build time 15 to 4 minutes, 99% platform availability.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/slab-dark.svg">
+  <img src="assets/slab-light.svg" width="100%" alt="Achraf B'Sibiss — backend engineer, Rails, Postgres, infrastructure. Casablanca, Morocco, remote. Open to senior backend roles. Measured outcomes: 5,000+ daily users, CI build time 15 minutes to 4 minutes, feature dev time down 50%, technician travel down 30%, 99% availability.">
 </picture>
 
-**I build the backend of field-operations software.** Founding engineer at TimLead since 2023 — from an empty repository to the platform below.
+**I build the backend of field-operations software.** Founding engineer at TimLead since 2023 — from an empty repository to a platform 5,000 people use every day.
 
 [Portfolio](https://achrafbsibiss.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/achraf-bsibiss-1479a5253/) · [Email](mailto:achraf.bsibiss11@gmail.com) · [X](https://x.com/achrafXTN)
 
-## What I build
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
-  <img src="assets/architecture-light.svg" width="100%" alt="Architecture of the TimLead platform. An offline-first PWA used by field technicians and a Hotwire web app used by dispatchers both talk to a modular Rails 7 monolith holding Hotwire, a REST API with JWT and OAuth, RBAC through Okta SSO, Stripe billing and Action Cable. Below it, a data layer of PostgreSQL, Redis, PostGIS, pgRouting and Elasticsearch, and an async layer of Sidekiq, Rails Event Store and a no-code automation engine. Live updates are pushed back to the dispatcher over Action Cable. Delivered with Docker, Kamal, GitHub Actions and Nginx on AWS and GCP, watched with OpenTelemetry and Sentry.">
-</picture>
+## What changed at TimLead
 
 | | Before | After |
-|---|---|---|
-| **Shipping a feature** | Hand-written, every time | Configured through a templating engine — **50% less dev time** |
+|---|---|---:|
+| **Shipping a feature** | Hand-written, every time | Configured through a templating engine — **−50%** |
 | **CI** | 15 minutes, the bottleneck | **4 minutes** |
-| **Routing technicians** | Driving more than working | PostGIS and pgRouting — **30% less travel** |
+| **Routing technicians** | Driving more than working | PostGIS and pgRouting — **−30%** |
 | **Changing a workflow** | Needed a developer | A no-code engine on Rails Event Store |
+| **Losing signal in the field** | Work stopped | Offline-first PWA workflows |
+| **Enterprise access** | One role for everyone | Granular RBAC with Okta SSO |
 
 ## Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
-  <img src="assets/projects-light.svg" width="100%" alt="Three projects. TimLead: field-operations SaaS, a modular Rails monolith built from an empty repo to 5,000+ daily users, using Rails 7, PostGIS and Sidekiq. F1 Race Predictor: a Rails 7.2 and Hotwire front end over a Python FastAPI model service. Agentic RAG for Formula 1: a LangGraph system that breaks a multi-hop question apart and answers each piece in order.">
-</picture>
+| Project | What it is | Year | Status |
+|---|---|---:|---:|
+| **TimLead** | Field-operations SaaS. Modular Rails monolith, empty repo to 5,000+ daily users. | 2023 | Running |
+| **F1 Race Predictor** | Rails 7.2 + Hotwire over a Python FastAPI model service. | 2025 | Live |
+| **Agentic RAG · F1** | LangGraph system that decomposes multi-hop questions. | 2025 | Building |
+| **Apex Karting** | Mobile-first PWA — online booking and live race timing. | 2024 | Live |
+| **Spring Product Manager** | Java Spring Boot with role-based access control. | 2024 | Archived |
 
-Plus **Apex Karting** (booking and live race timing, PWA), **Spring Product Manager** (Java, role-based access), and 30+ more public repositories.
+30+ more public repositories — mostly things built to understand something properly.
 
-## What I reach for
+## Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Stack by category. Languages: Ruby, Python, Java, JavaScript, Dart. Backend: Rails 7, Sidekiq, REST, WebSockets. Data: PostgreSQL, PostGIS, Redis, Elasticsearch. Infra: Docker, Kubernetes, Kamal, GitHub Actions. Agents: LangGraph, LLM APIs, MCP. Tested with RSpec, FactoryBot and Capybara, linted with RuboCop, scanned with Brakeman.">
-</picture>
+| | |
+|---|---:|
+| **Languages** | Ruby · Python · Java · JavaScript · Dart |
+| **Backend** | Rails 7 · Sidekiq · REST · JWT/OAuth · Action Cable |
+| **Data** | PostgreSQL · PostGIS · pgRouting · Redis · Elasticsearch |
+| **Infra** | Docker · Kubernetes · Kamal · GitHub Actions · Nginx · AWS · GCP |
+| **Observability** | OpenTelemetry · Sentry |
+| **Frontend** | Hotwire (Turbo/Stimulus) · Tailwind · React · Next.js · Flutter |
+| **Agents** | LangGraph · LLM APIs · Model Context Protocol |
+| **Quality** | RSpec · FactoryBot · Capybara · RuboCop · Brakeman |
 
-## The path so far
+## Record
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img src="assets/timeline-light.svg" width="100%" alt="Timeline. 2021: DUT in Web and Computer Science at EWA École du Digital. 2023: backend developer at Humaneo/Mibtech. 2023: founding engineer at TimLead, to the present. 2024: bachelor's in Web and Software Development at Sorbonne Université. 2025: master's in Big Data and Cloud Computing at ENSET Mohammedia, in progress.">
-</picture>
+| Year | | |
+|---:|---|---:|
+| **2025** | MSc, Big Data & Cloud Computing | ENSET Mohammedia — in progress |
+| **2024** | BSc, Web & Software Development | Sorbonne Université |
+| **2023** | Founding engineer | TimLead — present |
+| **2023** | Backend developer | Humaneo / Mibtech |
+| **2021** | DUT, Web & Computer Science | EWA École du Digital |
 
 ---
 
